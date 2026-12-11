@@ -29,7 +29,7 @@ python3 -m pytest tests/
 
 ## Purpose
 
-For users who cope by reinventing prompts or paying for prompt libraries. This catalog is free, beginner-friendly, and local-first — no API key required for most templates.
+For users who cope by reinventing prompts or paying for prompt libraries. This catalog is free, beginner-friendly, and local-first — no API key required for most templates. Maintained by Asdale Dynamics, LLC.
 
 ## Quick Start
 
@@ -58,7 +58,7 @@ organization/  → Meeting agendas, planning, retrospectives
 ## How to Use a Template
 
 1. Choose a template matching your task category
-2. Fill in the `[bracketed]` placeholders with your specific details
+2. Fill in the `[placeholder]` values with your specific details
 3. Paste into your preferred AI (Claude, ChatGPT, local LLM)
 4. Adjust based on output quality
 
@@ -72,10 +72,12 @@ cat writing/prompt_01.md
 
 ## Template Categories
 
-- **Writing** — emails, resumes, summaries, documentation
-- **Analysis** — data reports, code review, insights
-- **Coding** — functions, queries, scripts
-- **Organization** — agendas, planning, retrospectives
+- **Writing** — emails, resumes, summaries, documentation (41 templates)
+- **Analysis** — data reports, code review, insights (22 templates)
+- **Coding** — Python functions, SQL queries, generators (22 templates)
+- **Organization** — meeting agendas, planning, retrospectives (22 templates)
+
+**Total: 107 templates and counting**
 
 ## Contributing
 
@@ -84,3 +86,5 @@ Add your own templates by creating a new `.md` file in the appropriate category 
 ## License
 
 MIT LICENSE — see LICENSE file for details.
+
+Copyright (c) 2026 Asdale Dynamics, LLC
